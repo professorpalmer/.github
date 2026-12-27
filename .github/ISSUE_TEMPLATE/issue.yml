@@ -1,0 +1,17 @@
+name: Issue
+description: A bug or an idea
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How can I reproduce it?
+  - type: input
+    id: version
+    attributes:
+      label: Version and system
